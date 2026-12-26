@@ -8,56 +8,64 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>CleanHome - Professional Cleaning</title>
+<title>CleanHome</title>
 
 <style>
 
-*{margin:0;padding:0;box-sizing:border-box}
+*{box-sizing:border-box;scroll-behavior:smooth}
 
-body{font-family:Arial,sans-serif;color:#26332d;line-height:1.6}
+body{margin:0;font-family:Arial,sans-serif;color:#24352d;line-height:1.6}
 
-header{background:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 10px #ddd;z-index:10}
+header{background:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:10}
 
 .logo{font-size:25px;font-weight:bold;color:#198754}
 
-nav a{color:#26332d;text-decoration:none;margin-left:18px;font-weight:bold}
+nav{display:flex;gap:18px;flex-wrap:wrap}
 
-.hero{min-height:480px;background:linear-gradient(#0006,#0006),url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;align-items:center;padding:60px 9%;color:white}
+nav a{text-decoration:none;color:#294638;font-weight:bold}
 
-.hero h1{font-size:48px;max-width:600px}
+.hero{min-height:480px;background:linear-gradient(#0006,#0006),url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:40px 20px}
 
-.hero p{font-size:19px;margin:18px 0}
+.hero h1{font-size:44px}
 
-.btn{display:inline-block;background:#198754;color:white;padding:13px 25px;border-radius:6px;text-decoration:none;font-weight:bold}
+.btn{display:inline-block;background:#198754;color:white;padding:12px 24px;border-radius:7px;text-decoration:none}
 
-section{padding:75px 8%;text-align:center}
+section{padding:65px 7%;scroll-margin-top:85px}
 
-h2{font-size:34px;margin-bottom:15px;color:#198754}
+.section-title{text-align:center;font-size:32px;margin-bottom:30px}
 
-.intro{margin-bottom:35px;color:#666}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
 
-.cards{display:flex;flex-wrap:wrap;gap:22px;justify-content:center}
+.card{background:#f5f9f6;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:20px}
 
-.card{background:#f5faf6;padding:28px;border-radius:12px;flex:1 1 230px;max-width:330px}
+.card img{width:100%;height:190px;object-fit:cover}
+  .card h3{color:#198754}
 
-.card h3{font-size:22px;margin-bottom:12px}
+.card p{padding:0 18px}
 
-.card p{margin:8px 0}
+.about{background:#eef6f0;text-align:center}
 
-.about{background:#eef7f0}
+.about p{max-width:750px;margin:auto}
 
-.price{font-size:35px;color:#198754;font-we
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+
+.price-card{border:1px solid #ddd;border-radius:12px;text-align:center;padding:25px 15px}
+
+.price{font-size:35px;color:#198754;font-weight:bold;margin:15px}
+
 .featured{border:2px solid #198754}
+
+.contact{background:#eef6f0;text-align:center}
 
 footer{background:#183d2c;color:white;text-align:center;padding:28px}
 
 @media(max-width:700px){
 
-header{flex-direction:column;gap:12px}
+header{justify-content:center;gap:12px}
 
-nav a{margin:5px;font-size:13px}
+nav{justify-content:center;gap:12px}
 
-.hero h1{font-size:36px}
+.hero h1{font-size:34px}
 
 }
 
@@ -76,19 +84,55 @@ nav a{margin:5px;font-size:13px}
 <a href="#home">Home</a>
 
 <a href="#services">Services</a>
+<section id="services">
 
-<a href="#about">About</a>
+<h2 class="section-title">Our Services</h2>
 
-<a href="#pricing">Pricing</a>
+<div class="services">
 
-<a href="#contact">Contact</a>
+<div class="card">
 
-</nav>
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="Home cleaning">
 
-</header>
+<h3>Home Cleaning</h3>
 
-<div class="hero" id="home">
+<p>Keep your home fresh, clean and comfortable.</p>
 
-<div>
+</div>
 
-<h1>A Cleaner Home. A Happier Lif
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Office cleaning">
+
+<h3>Office Cleaning</h3>
+
+<p>A clean workspace for a productive day.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80" alt="Deep cleaning">
+
+<h3>Deep Cleaning</h3>
+
+<p>Detailed cleaning for every corner.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2 class="section-title">About CleanHome</h2>
+
+<p>CleanHome is a cleaning service website demo de
+  </p>
+
+</section>
+
+</body>
+
+</html>
